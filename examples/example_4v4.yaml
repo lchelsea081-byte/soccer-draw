@@ -1,0 +1,149 @@
+# 4v4小场训练示例配置
+# 菱形站位传球练习
+
+metadata:
+  name: "4v4菱形传球练习"
+  description: "培养4v4比赛中的菱形站位意识和传球配合"
+  duration: "15分钟"
+  intensity: "中等"
+  age_group: "U8-U10"
+  source: "KNVB青训体系"
+
+# 场地设置
+field:
+  type: "4v4"
+  width: 20    # 米
+  length: 30   # 米
+  goal_width: 3
+
+# 装备设置
+equipment:
+  balls: 4
+  cones: 8
+  goals: 2
+
+# 球员配置
+players:
+  # 红队（进攻方）
+  - id: "R1"
+    number: 1
+    team: "red"
+    x: 25
+    y: 50
+    role: "后卫"
+    
+  - id: "R2"
+    number: 2
+    team: "red"
+    x: 50
+    y: 25
+    role: "左前卫"
+    
+  - id: "R3"
+    number: 3
+    team: "red"
+    x: 50
+    y: 75
+    role: "右前卫"
+    
+  - id: "R4"
+    number: 4
+    team: "red"
+    x: 75
+    y: 50
+    role: "前锋"
+
+  # 蓝队（防守方）- 线型站位
+  - id: "B1"
+    number: 1
+    team: "blue"
+    x: 60
+    y: 20
+    role: "后卫"
+    
+  - id: "B2"
+    number: 2
+    team: "blue"
+    x: 70
+    y: 40
+    role: "中场"
+    
+  - id: "B3"
+    number: 3
+    team: "blue"
+    x: 70
+    y: 60
+    role: "中场"
+    
+  - id: "B4"
+    number: 4
+    team: "blue"
+    x: 60
+    y: 80
+    role: "后卫"
+
+# 球的位置
+ball:
+  x: 50
+  y: 50
+  possession: "R2"  # 红队2号持球
+
+# 路线配置（传球和跑动）
+routes:
+  # 传球路线
+  - id: "pass1"
+    type: "pass"
+    start: [50, 25]
+    end: [50, 50]
+    label: "传球"
+    style: "dashed"
+    
+  - id: "pass2"
+    type: "pass"
+    start: [50, 50]
+    end: [75, 50]
+    label: "直塞"
+    style: "solid"
+    
+  # 跑动路线
+  - id: "run1"
+    type: "run"
+    start: [50, 25]
+    end: [70, 30]
+    label: "插上"
+    style: "solid"
+    
+  - id: "run2"
+    type: "run"
+    start: [50, 75]
+    end: [70, 70]
+    label: "插上"
+    style: "solid"
+
+# 训练说明
+drill:
+  steps:
+    - "1. 红队按照菱形站位"
+    - "2. 后卫R1传球给左前卫R2"
+    - "3. R2接球后有两个选择："
+    - "   a) 传给前锋R4"
+    - "   b) 传给右前卫R3"
+    - "4. 两侧前卫要随时准备插上进攻"
+    
+  coaching_points:
+    - "保持菱形结构，拉开场地宽度"
+    - "传球要一脚或两脚完成"
+    - "无球跑动要积极"
+    - "注意与队友的距离和角度"
+    
+  variations:
+    - "增加一个防守队员"
+    - "限制触球次数（最多2次）"
+    - "要求必须左右转移后再进攻"
+
+# 输出设置
+output:
+  width: 800
+  height: 1200
+  dpi: 300
+  format: "png"

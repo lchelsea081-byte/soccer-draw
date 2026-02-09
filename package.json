@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "name": "soccer-draw",
+  "description": "足球训练示意图自动生成工具",
+  "author": "小K",
+  "license": "MIT"
+}
